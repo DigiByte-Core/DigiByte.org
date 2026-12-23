@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Stablecoinul nativ, non-custodial al DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar generează lichiditate legată de USD direct pe mainnetul DigiByte prin blocarea DGB în rezerve on-chain. Nu există emitent, custodian sau cheie de administrator — doar aceeași rețea proof-of-work care securizează DGB din 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar este conceput să urmărească valoarea dolarului american prin supracolateralizare cu DGB. Nu există emitent, custodian sau cheie de administrator — doar aceeași rețea proof-of-work care securizează DGB din 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Complet non-custodial: utilizatorii blochează DGB, utilizatorii dețin DigiDollar. Nicio terță parte nu preia vreodată custodia.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Un roster de oracoli MuSig2 Schnorr publică feed-ul de preț USD cu semnături agregate, rezistente la manipulare.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT și USDC sunt IOU-uri emise de o companie centralizată care deține rezerve în afara lanțului. DigiDollar nu are nici emitent, nici custodian. Fiecare unitate este garantată de DGB time-locked direct pe blockchainul DigiByte, iar mint/redeem este impus de reguli de consens — nu de promisiunea unei companii.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Ce sprijină peg-ul și cum ajunge prețul USD on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Cum vizează DigiDollar valoarea dolarului american?</summary>
 						<p data-i18n="digidollar.faq2.a">Fiecare DigiDollar este garantat cu colateral DGB time-locked în rezerve on-chain. Prețul USD/DGB este furnizat de un roster de oracoli MuSig2 Schnorr: mai mulți oracoli independenți co-semnează fiecare actualizare cu o singură semnătură Schnorr agregată, astfel încât rețeaua validează feed-ul criptografic fără a avea încredere într-un singur publisher.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Cum să mintez sau să răscumpăr DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mintează blocând DGB într-un output de rezervă DigiDollar folosind un portofel compatibil sau DigiByte Core v9.26.6+. Răscumpără arzând DigiDollar pentru a debloca DGB-ul subiacent. Toate operațiunile se decontează în următorul bloc de 15 secunde — fără bridge-uri, wrappere sau intermediari off-chain.</p>
+						<p data-i18n="digidollar.faq3.a">Mintează blocând DGB într-un output de rezervă DigiDollar folosind un portofel compatibil sau DigiByte Core v9.26.6+. Proprietarii de seifuri eligibili își pot debloca propria garanție DGB după scadență, arzând cantitatea necesară de DigiDollar. Nu este garantată nicio valoare fixă de răscumpărare în USD. Toate operațiunile se decontează în următorul bloc de 15 secunde — fără bridge-uri, wrappere sau intermediari off-chain.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar este conceput să urmărească valoarea unui dolar american. Valoarea sa de piață poate fluctua. Deținerea de DigiDollar nu garantează răscumpărarea pentru 1 USD sau pentru DGB în valoare de 1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Live pe mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">O stablecoin complet non-custodial care generează lichiditate ancorată în USD prin rezerve DGB blocate temporal.</p>
+						<p data-i18n="roadmap.digidollar.body">Activ pe mainnet-ul DigiByte: un stablecoin complet non-custodial, conceput să urmărească valoarea dolarului american prin garanție DGB blocată în timp, activat prin semnalizarea minerilor BIP9 și securizat de un set de oracole MuSig2 Schnorr.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Descoperă DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

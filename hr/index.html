@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">DigiByteov vlastiti, non-custodial stablecoin.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar generira likvidnost vezanu uz USD izravno na DigiByte mainnetu zaključavanjem DGB-a u on-chain rezerve. Nema izdavatelja, nema custodiana i nema admin ključa — samo ista proof-of-work mreža koja osigurava DGB od 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar je osmišljen da prati vrijednost američkog dolara putem prekomjerne kolateralizacije u DGB-u. Nema izdavatelja, nema custodiana i nema admin ključa — samo ista proof-of-work mreža koja osigurava DGB od 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Potpuno non-custodial: korisnici zaključavaju DGB, korisnici drže DigiDollar. Nijedna treća strana nikada ne preuzima skrbništvo.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">MuSig2 Schnorr proročanski roster objavljuje USD cjenovni feed s agregiranim, protuprijevarnim potpisima.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT i USDC su zadužnice koje izdaje centralizirana tvrtka koja drži rezerve izvan lanca. DigiDollar nema ni izdavatelja ni custodiana. Svaka jedinica podržana je DGB-om vremenski zaključanim izravno na DigiByte blockchainu, a mint/redeem provode pravila konsenzusa — a ne obećanje tvrtke.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Što podupire peg i kako USD cijena dolazi on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Kako DigiDollar cilja vrijednost američkog dolara?</summary>
 						<p data-i18n="digidollar.faq2.a">Svaki DigiDollar podržan je vremenski zaključanim DGB kolateralom u on-chain rezervama. USD/DGB cijenu isporučuje MuSig2 Schnorr proročanski roster: više neovisnih proročanstava suvlasnički potpisuje svako ažuriranje jednim agregiranim Schnorrovim potpisom, tako da mreža validira feed kriptografski bez povjerenja u pojedinog publishera.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Kako mintam ili redemam DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mintaj zaključavanjem DGB-a u DigiDollar rezervni output pomoću kompatibilnog novčanika ili DigiByte Core v9.26.6+. Redemaj sagorijevanjem DigiDollara kako bi otključao osnovni DGB. Sve operacije poravnavaju se u sljedećem 15-sekundnom bloku — bez bridgeva, wrappera i off-chain posrednika.</p>
+						<p data-i18n="digidollar.faq3.a">Mintaj zaključavanjem DGB-a u DigiDollar rezervni output pomoću kompatibilnog novčanika ili DigiByte Core v9.26.6+. Vlasnici trezora koji ispunjavaju uvjete mogu nakon dospijeća otključati vlastiti DGB collateral spaljivanjem potrebne količine DigiDollara. Ne jamči se nikakva fiksna otkupna vrijednost u USD. Sve operacije poravnavaju se u sljedećem 15-sekundnom bloku — bez bridgeva, wrappera i off-chain posrednika.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar je osmišljen da prati vrijednost jednog američkog dolara. Njegova tržišna vrijednost može varirati. Držanje DigiDollara ne jamči otkup za 1 USD ni za DGB u vrijednosti od 1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Uživo na mainnetu</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Potpuno ne-skrbnički stablecoin koji generira likvidnost vezanu uz USD putem vremenski zaključanih DGB rezervi.</p>
+						<p data-i18n="roadmap.digidollar.body">Aktivan na DigiByte mainnetu: potpuno non-custodial stablecoin osmišljen da prati vrijednost američkog dolara putem vremenski zaključanog DGB collaterala, aktiviran BIP9 signalizacijom rudara i osiguran MuSig2 Schnorr rosterom oraclea.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Istraži DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

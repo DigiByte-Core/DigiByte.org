@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">สเตเบิลคอยน์ native แบบ non-custodial ของ DigiByte</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar สร้างสภาพคล่องที่ตรึงกับ USD โดยตรงบน mainnet ของ DigiByte ด้วยการล็อก DGB ไว้ในสำรอง on-chain ไม่มีผู้ออกเหรียญ ไม่มีผู้เก็บรักษา และไม่มี admin key — มีเพียงเครือข่าย proof-of-work เดียวกันที่ปกป้อง DGB มาตั้งแต่ปี 2014</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar ได้รับการออกแบบให้อ้างอิงตามมูลค่าของดอลลาร์สหรัฐผ่านการวาง DGB เป็นหลักประกันเกินมูลค่า ไม่มีผู้ออกเหรียญ ไม่มีผู้เก็บรักษา และไม่มี admin key — มีเพียงเครือข่าย proof-of-work เดียวกันที่ปกป้อง DGB มาตั้งแต่ปี 2014</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">non-custodial อย่างสมบูรณ์: ผู้ใช้ล็อก DGB ผู้ใช้ถือ DigiDollar ไม่มีบุคคลที่สามใดเข้ามาถือครองแทน</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">คณะออราเคิล MuSig2 Schnorr เผยแพร่ฟีดราคา USD ด้วยลายเซ็นแบบรวมและกันการปลอมแปลง</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT และ USDC เป็นตราสารหนี้ที่ออกโดยบริษัทศูนย์กลางที่ถือสำรองนอกเชน DigiDollar ไม่มีทั้งผู้ออกและผู้เก็บรักษา แต่ละหน่วยหนุนหลังด้วย DGB ที่ล็อกเวลาโดยตรงบนบล็อกเชน DigiByte และ mint/ไถ่ถอนบังคับใช้ด้วยกฎ consensus — ไม่ใช่คำสัญญาของบริษัท</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">อะไรค้ำจุน peg และราคา USD มาถึง on-chain อย่างไร?</summary>
+						<summary data-i18n="digidollar.faq2.q">DigiDollar มุ่งรักษามูลค่าให้เทียบเท่าดอลลาร์สหรัฐได้อย่างไร</summary>
 						<p data-i18n="digidollar.faq2.a">DigiDollar แต่ละหน่วยหนุนหลังด้วยหลักประกัน DGB ที่ล็อกเวลาในสำรอง on-chain ราคา USD/DGB ส่งโดยคณะออราเคิล MuSig2 Schnorr: ออราเคิลอิสระหลายรายลงนามร่วมแต่ละอัปเดตด้วยลายเซ็น Schnorr แบบรวมเพียงลายเซ็นเดียว เครือข่ายจึงตรวจสอบฟีดในเชิงเข้ารหัสได้โดยไม่ต้องเชื่อผู้เผยแพร่รายใดรายหนึ่ง</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">จะ mint หรือไถ่ถอน DigiDollar อย่างไร?</summary>
-						<p data-i18n="digidollar.faq3.a">mint โดยล็อก DGB ในเอาต์พุตสำรอง DigiDollar ผ่านกระเป๋าที่รองรับหรือ DigiByte Core v9.26.6+ ไถ่ถอนโดยเผา DigiDollar เพื่อปลดล็อก DGB ที่หนุนหลัง ทุกรายการยืนยันในบล็อก 15 วินาทีถัดไป — ไม่มีบริดจ์ ไม่มี wrapper ไม่มีตัวกลางนอกเชน</p>
+						<p data-i18n="digidollar.faq3.a">mint โดยล็อก DGB ในเอาต์พุตสำรอง DigiDollar ผ่านกระเป๋าที่รองรับหรือ DigiByte Core v9.26.6+ เจ้าของ vault ที่มีคุณสมบัติครบถ้วนอาจปลดล็อกหลักประกัน DGB ของตนเองหลังครบกำหนดได้ โดยเผา DigiDollar ตามจำนวนที่กำหนด ไม่มีการรับประกันมูลค่าไถ่ถอนคงที่เป็น USD ทุกรายการยืนยันในบล็อก 15 วินาทีถัดไป — ไม่มีบริดจ์ ไม่มี wrapper ไม่มีตัวกลางนอกเชน</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar ได้รับการออกแบบให้อ้างอิงตามมูลค่าหนึ่งดอลลาร์สหรัฐ มูลค่าตลาดอาจผันผวน การถือ DigiDollar ไม่รับประกันการไถ่ถอนเป็นเงิน $1 USD หรือ DGB มูลค่า $1 USD</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">ใช้งานจริงบน mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">stablecoin แบบไม่ถือทรัพย์อย่างสมบูรณ์ ที่สร้างสภาพคล่องผูกกับ USD ผ่านเงินสำรอง DGB ที่ล็อกตามเวลา</p>
+						<p data-i18n="roadmap.digidollar.body">ใช้งานจริงบน mainnet ของ DigiByte: stablecoin แบบ non-custodial เต็มรูปแบบ ที่ออกแบบให้อ้างอิงตามมูลค่าของดอลลาร์สหรัฐผ่านหลักประกัน DGB ที่ล็อกตามเวลา เปิดใช้งานผ่านการส่งสัญญาณของนักขุด BIP9 และรักษาความปลอดภัยโดยชุด oracle MuSig2 Schnorr</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">สำรวจ DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

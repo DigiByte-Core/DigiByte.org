@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">DigiByte se eie, non-custodial stablecoin.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar skep USD-gekoppelde likiditeit reguit op die DigiByte-mainnet deur DGB in on-chain reserwes te sluit. Geen uitreiker, geen bewaarder en geen admin-sleutel nie — net dieselfde proof-of-work-netwerk wat DGB sedert 2014 beskerm.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar is ontwerp om die waarde van die Amerikaanse dollar te volg deur DGB-oorkollateralisering. Geen uitreiker, geen bewaarder en geen admin-sleutel nie — net dieselfde proof-of-work-netwerk wat DGB sedert 2014 beskerm.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Ten volle non-custodial: gebruikers sluit DGB, gebruikers hou DigiDollar. Geen derde party neem ooit bewaring nie.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">'n MuSig2 Schnorr-orakel-rooster publiseer die USD-prysvoer met gebundelde, peuterbestande handtekeninge.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT en USDC is skuldbewyse uitgereik deur 'n gesentraliseerde maatskappy wat reserwes buite die ketting hou. DigiDollar het geen uitreiker of bewaarder nie. Elke eenheid word gerugsteun deur DGB wat tydgesluit is direk op die DigiByte-blockchain, en mint/redeem word afgedwing deur konsensusreëls — nie deur 'n maatskappy se belofte nie.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Wat rugsteun die peg en hoe kom die USD-prys op die ketting?</summary>
+						<summary data-i18n="digidollar.faq2.q">Hoe mik DigiDollar op die waarde van die Amerikaanse dollar?</summary>
 						<p data-i18n="digidollar.faq2.a">Elke DigiDollar word gerugsteun deur tydgesluit­de DGB-onderpand in on-chain reserwes. Die USD/DGB-prys word gelewer deur 'n MuSig2 Schnorr-orakel-rooster: verskeie onafhanklike orakels teken elke opdatering saam met een gebundelde Schnorr-handtekening, sodat die netwerk die voer kriptografies valideer sonder om 'n enkele publiseerder te vertrou.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Hoe mint of redeem ek DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mint deur DGB in 'n DigiDollar-reserwe-output te sluit met 'n versoenbare beursie of DigiByte Core v9.26.6+. Redeem deur DigiDollar te verbrand om die onderliggende DGB los te maak. Alle bewerkings vereffen in die volgende 15-sekonde-blok — geen brûe, geen wrappers en geen off-chain tussengangers nie.</p>
+						<p data-i18n="digidollar.faq3.a">Mint deur DGB in 'n DigiDollar-reserwe-output te sluit met 'n versoenbare beursie of DigiByte Core v9.26.6+. Kwalifiserende kluiseienaars mag ná die vervaltyd hul eie DGB-onderpand ontsluit deur die vereiste hoeveelheid DigiDollar te verbrand. Geen vaste USD-aflossingswaarde word gewaarborg nie. Alle bewerkings vereffen in die volgende 15-sekonde-blok — geen brûe, geen wrappers en geen off-chain tussengangers nie.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar is ontwerp om die waarde van een Amerikaanse dollar te volg. Die markwaarde daarvan kan wissel. Om DigiDollar te hou, waarborg nie aflossing vir $1 USD of $1 USD se waarde in DGB nie.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Regstreeks op mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">'n Volledig nie-bewarings stablecoin wat USD-gekoppelde likiditeit genereer via tyd-vergrendelde DGB-reserwes.</p>
+						<p data-i18n="roadmap.digidollar.body">Aktief op die DigiByte-mainnet: ’n volledig nie-bewarende stablecoin wat ontwerp is om die waarde van die Amerikaanse dollar te volg deur tydgesluite DGB-onderpand, geaktiveer deur BIP9-mynwerkersein en beveilig deur ’n MuSig2 Schnorr-orakel-rooster.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Verken DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

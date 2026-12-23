@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">DigiByte のネイティブな非カストディアル・ステーブルコイン。</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar は DGB をオンチェーンのリザーブにロックすることで、DigiByte メインネット上で直接 USD 連動の流動性を生み出します。発行者もカストディアンも管理鍵もなく、あるのは 2014 年から DGB を守り続けているのと同じプルーフ・オブ・ワークのネットワークだけです。</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar は、DGB の超過担保を通じて米ドルの価値に連動するよう設計されています。発行者もカストディアンも管理鍵もなく、あるのは 2014 年から DGB を守り続けているのと同じプルーフ・オブ・ワークのネットワークだけです。</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">完全に非カストディアル:ユーザーが DGB をロックし、ユーザーが DigiDollar を保有します。第三者がカストディを預かることは一切ありません。</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">MuSig2 Schnorr オラクル・ロースターが、集約された改ざん耐性のある署名で USD 価格フィードを公開します。</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT と USDC は、オフチェーンのリザーブを保有する中央集権的な企業が発行する借用証書(IOU)です。DigiDollar には発行者もカストディアンも存在しません。すべての単位は、DigiByte ブロックチェーン上で直接タイムロックされた DGB によって裏付けられ、ミント/償還は企業の約束ではなくコンセンサスルールによって強制されます。</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">ペッグを支えるものは何で、USD 価格はどのようにオンチェーンに乗るのですか?</summary>
+						<summary data-i18n="digidollar.faq2.q">DigiDollar はどのように米ドルの価値を目標にしていますか？</summary>
 						<p data-i18n="digidollar.faq2.a">各 DigiDollar は、オンチェーンのリザーブに保管されたタイムロック済みの DGB 担保で裏付けられています。USD/DGB 価格は MuSig2 Schnorr オラクル・ロースターによって配信されます:複数の独立したオラクルが各更新を単一の集約 Schnorr 署名で共同署名するため、ネットワークは特定のパブリッシャーを信頼することなく、暗号学的にフィードを検証できます。</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">DigiDollar のミントや償還はどうやって行いますか?</summary>
-						<p data-i18n="digidollar.faq3.a">対応ウォレットまたは DigiByte Core v9.26.6+ で、DGB を DigiDollar リザーブアウトプットにロックしてミントします。DigiDollar をバーンすることで裏付けの DGB がアンロックされ、償還されます。すべての操作は次の15秒ブロックで決済されます——ブリッジも、ラッパーも、オフチェーンの仲介者もありません。</p>
+						<p data-i18n="digidollar.faq3.a">対応ウォレットまたは DigiByte Core v9.26.6+ で、DGB を DigiDollar リザーブアウトプットにロックしてミントします。条件を満たすボールトの所有者は、満期後に必要な量の DigiDollar をバーンすることで、自身の DGB 担保をアンロックできます。米ドル建ての固定償還価値は保証されません。すべての操作は次の15秒ブロックで決済されます——ブリッジも、ラッパーも、オフチェーンの仲介者もありません。</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar は 1 米ドルの価値に連動するよう設計されています。市場価値は変動する可能性があります。DigiDollar を保有していても、1 米ドルまたは 1 米ドル相当の DGB での償還は保証されません。</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">メインネットで稼働中</span></h3>
-						<p data-i18n="roadmap.digidollar.body">DGBをタイムロックで担保し、米ドル連動の流動性を生み出す、完全な非カストディアル型ステーブルコイン。</p>
+						<p data-i18n="roadmap.digidollar.body">DigiByte メインネットで稼働中：タイムロックされた DGB 担保を通じて米ドルの価値に連動するよう設計された、完全ノンカストディアルなステーブルコイン。BIP9 のマイナーシグナリングで有効化され、MuSig2 Schnorr オラクル群によって保護されています。</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">DigiDollarを見る</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

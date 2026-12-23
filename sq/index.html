@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Stablecoin-i vetjak, jo-kujdestar i DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar gjeneron likuiditet të lidhur me USD drejtpërdrejt në mainnetin e DigiByte duke bllokuar DGB në rezerva on-chain. Nuk ka emitues, nuk ka kujdestar dhe nuk ka çelës administratori — vetëm i njëjti rrjet proof-of-work që siguron DGB që nga 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar është projektuar të ndjekë vlerën e dollarit amerikan përmes mbikolateralizimit me DGB. Nuk ka emitues, nuk ka kujdestar dhe nuk ka çelës administratori — vetëm i njëjti rrjet proof-of-work që siguron DGB që nga 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Plotësisht jo-kujdestar: përdoruesit bllokojnë DGB, përdoruesit mbajnë DigiDollar. Asnjë palë e tretë nuk merr kurrë kujdestari.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Një roster orakujsh MuSig2 Schnorr publikon feed-in e çmimit USD me firma të agreguara dhe të pandryshueshme.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT dhe USDC janë IOU të lëshuara nga një kompani e centralizuar që mban rezerva jashtë zinxhirit. DigiDollar nuk ka as emitues, as kujdestar. Çdo njësi mbështetet nga DGB i bllokuar kohore drejtpërdrejt në blockchain-in e DigiByte, dhe mint/redeem imponohen nga rregullat e konsensusit — jo nga premtimi i një kompanie.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Çfarë e mbështet peg-un dhe si arrin çmimi USD on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Si synon DigiDollar vlerën e dollarit amerikan?</summary>
 						<p data-i18n="digidollar.faq2.a">Çdo DigiDollar mbështetet nga kolateral DGB i bllokuar kohore në rezerva on-chain. Çmimin USD/DGB e ofron një roster orakujsh MuSig2 Schnorr: disa orakuj të pavarur bashkë-firmosin çdo përditësim me një firmë të vetme të agreguar Schnorr, kështu që rrjeti e vërteton feed-in kriptografikisht pa i besuar asnjë publikuesi të vetëm.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Si të minoj ose shpengoj DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mintoj duke bllokuar DGB në një output rezervë DigiDollar me një portofol të përputhshëm ose DigiByte Core v9.26.6+. Shpengoj duke djegur DigiDollar për të zhbllokuar DGB-në themelore. Të gjitha operacionet zgjidhen në bllokun tjetër 15 sekondësh — pa ura, pa wrappers dhe pa ndërmjetës off-chain.</p>
+						<p data-i18n="digidollar.faq3.a">Mintoj duke bllokuar DGB në një output rezervë DigiDollar me një portofol të përputhshëm ose DigiByte Core v9.26.6+. Pronarët e kasafortave që plotësojnë kushtet mund të zhbllokojnë kolateralin e tyre DGB pas maturimit duke djegur sasinë e kërkuar të DigiDollar. Nuk garantohet asnjë vlerë fikse shpengimi në USD. Të gjitha operacionet zgjidhen në bllokun tjetër 15 sekondësh — pa ura, pa wrappers dhe pa ndërmjetës off-chain.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar është projektuar të ndjekë vlerën e një dollari amerikan. Vlera e tij në treg mund të luhatet. Mbajtja e DigiDollar nuk garanton shpengimin për 1 USD ose për DGB me vlerë 1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Live në mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Një stablecoin plotësisht jo-kustodial që gjeneron likuiditet të lidhur me USD përmes rezervave DGB të bllokuara në kohë.</p>
+						<p data-i18n="roadmap.digidollar.body">Aktiv në mainnet-in e DigiByte: një stablecoin plotësisht non-custodial i projektuar të ndjekë vlerën e dollarit amerikan përmes kolateralit DGB të kyçur në kohë, i aktivizuar me sinjalizimin e minatorëve BIP9 dhe i siguruar nga një grup orakujsh MuSig2 Schnorr.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Eksploro DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

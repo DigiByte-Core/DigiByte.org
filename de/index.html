@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Der native, nicht-verwahrte Stablecoin von DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar erzeugt USD-gebundene Liquidität direkt auf dem DigiByte-Mainnet, indem DGB in On-Chain-Reserven gesperrt wird. Kein Emittent, kein Verwahrer, kein Admin-Key — nur dasselbe Proof-of-Work-Netzwerk, das DGB seit 2014 sichert.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar ist darauf ausgelegt, durch DGB-Überbesicherung dem Wert des US-Dollars zu folgen. Kein Emittent, kein Verwahrer, kein Admin-Key — nur dasselbe Proof-of-Work-Netzwerk, das DGB seit 2014 sichert.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Vollständig nicht-verwahrt: Nutzer sperren DGB, Nutzer halten DigiDollar. Kein Dritter übernimmt jemals die Verwahrung.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Eine MuSig2-Schnorr-Oracle-Gruppe veröffentlicht den USD-Preisfeed mit aggregierten, manipulationssicheren Signaturen.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT und USDC sind Schuldscheine eines zentralisierten Unternehmens, das Off-Chain-Reserven hält. DigiDollar hat weder Emittent noch Verwahrer. Jede Einheit ist durch DGB gedeckt, das direkt auf der DigiByte-Blockchain zeit-gesperrt ist, und Mint/Redeem wird durch Konsensregeln erzwungen — nicht durch das Versprechen eines Unternehmens.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Was deckt den Peg ab und wie kommt der USD-Preis on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Wie zielt DigiDollar auf den Wert des US-Dollars ab?</summary>
 						<p data-i18n="digidollar.faq2.a">Jeder DigiDollar ist durch zeit-gesperrtes DGB-Collateral in On-Chain-Reserven gedeckt. Der USD/DGB-Preis wird von einer MuSig2-Schnorr-Oracle-Gruppe geliefert: mehrere unabhängige Oracles co-signieren jedes Update mit einer einzigen aggregierten Schnorr-Signatur, sodass das Netzwerk den Feed kryptografisch validiert, ohne einem einzelnen Publisher zu vertrauen.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Wie mintet oder redeemt man DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mint durch Sperren von DGB in einen DigiDollar-Reserve-Output mit einem DigiDollar-fähigen Wallet oder DigiByte Core v9.26.6+. Redeem durch Verbrennen von DigiDollar, um das zugrundeliegende DGB freizuschalten. Alle Operationen werden im nächsten 15-Sekunden-Block bestätigt — keine Bridges, keine Wrapper, keine Off-Chain-Intermediäre.</p>
+						<p data-i18n="digidollar.faq3.a">Mint durch Sperren von DGB in einen DigiDollar-Reserve-Output mit einem DigiDollar-fähigen Wallet oder DigiByte Core v9.26.6+. Berechtigte Vault-Inhaber können nach Ablauf der Laufzeit ihr eigenes DGB-Collateral freischalten, indem sie die erforderliche Menge DigiDollar verbrennen. Ein fester Einlösewert in USD wird nicht garantiert. Alle Operationen werden im nächsten 15-Sekunden-Block bestätigt — keine Bridges, keine Wrapper, keine Off-Chain-Intermediäre.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar ist darauf ausgelegt, dem Wert eines US-Dollars zu folgen. Sein Marktwert kann schwanken. Das Halten von DigiDollar garantiert keine Einlösung für 1 USD oder für DGB im Wert von 1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Live im Mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Ein vollständig non-custodial Stablecoin, der USD-gebundene Liquidität über zeitverschlossene DGB-Reserven erzeugt.</p>
+						<p data-i18n="roadmap.digidollar.body">Live auf dem DigiByte-Mainnet: ein vollständig non-custodial Stablecoin, der darauf ausgelegt ist, durch zeit-gesperrtes DGB-Collateral dem Wert des US-Dollars zu folgen, aktiviert über BIP9-Miner-Signaling und gesichert durch eine MuSig2-Schnorr-Oracle-Gruppe.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">DigiDollar entdecken</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

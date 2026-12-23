@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">العملة المستقرة الأصلية وغير الحفظية لـ DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">يولّد DigiDollar سيولة مربوطة بالدولار الأمريكي مباشرة على الشبكة الرئيسية لـ DigiByte عبر قفل DGB في احتياطيات على السلسلة. لا يوجد مُصدِر ولا وصي ولا مفتاح مسؤول — فقط الشبكة نفسها القائمة على إثبات العمل التي تحمي DGB منذ 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">صُمم DigiDollar لتتبّع قيمة الدولار الأمريكي من خلال الضمان الزائد بعملة DGB. لا يوجد مُصدِر ولا وصي ولا مفتاح مسؤول — فقط الشبكة نفسها القائمة على إثبات العمل التي تحمي DGB منذ 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">غير حفظية بالكامل: يقفل المستخدمون DGB، ويحتفظ المستخدمون بـ DigiDollar. لا يستلم أي طرف ثالث الحفظ أبدًا.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">يقوم فريق أوراكل MuSig2 Schnorr بنشر تغذية سعر الدولار الأمريكي بتواقيع مجمَّعة ومقاومة للتلاعب.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT وUSDC هما سندات دين تصدرها شركة مركزية تحتفظ باحتياطيات خارج السلسلة. لا يوجد لـ DigiDollar مُصدِر ولا وصي. كل وحدة مدعومة بـ DGB مقفل زمنيًا مباشرة على بلوكشين DigiByte، ويُفرض السك/الاسترداد بواسطة قواعد الإجماع — وليس بوعد شركة.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">ما الذي يدعم الربط وكيف يصل سعر الدولار الأمريكي إلى السلسلة؟</summary>
+						<summary data-i18n="digidollar.faq2.q">كيف يستهدف DigiDollar قيمة الدولار الأمريكي؟</summary>
 						<p data-i18n="digidollar.faq2.a">كل DigiDollar مدعوم بضمان DGB مقفل زمنيًا في احتياطيات على السلسلة. يتم توفير سعر USD/DGB بواسطة فريق أوراكل MuSig2 Schnorr: توقّع عدة أوراكل مستقلة كل تحديث بتوقيع Schnorr مجمَّع واحد، فتتحقق الشبكة من التغذية تشفيريًا دون الاعتماد على أي ناشر واحد.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">كيف يمكنني سك أو استرداد DigiDollar؟</summary>
-						<p data-i18n="digidollar.faq3.a">قم بالسك عبر قفل DGB في مخرج احتياطي DigiDollar باستخدام محفظة متوافقة أو DigiByte Core v9.26.6+. استرد عبر حرق DigiDollar لإطلاق DGB الأساسي. تتم تسوية جميع العمليات في الكتلة التالية البالغة 15 ثانية — بلا جسور، ولا wrappers، ولا وسطاء خارج السلسلة.</p>
+						<p data-i18n="digidollar.faq3.a">قم بالسك عبر قفل DGB في مخرج احتياطي DigiDollar باستخدام محفظة متوافقة أو DigiByte Core v9.26.6+. يجوز لأصحاب الخزائن المؤهلين فتح ضمانهم الخاص من DGB بعد تاريخ الاستحقاق عن طريق حرق المقدار المطلوب من DigiDollar. لا توجد أي قيمة استرداد ثابتة مضمونة بالدولار الأمريكي. تتم تسوية جميع العمليات في الكتلة التالية البالغة 15 ثانية — بلا جسور، ولا wrappers، ولا وسطاء خارج السلسلة.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">صُمم DigiDollar لتتبّع قيمة دولار أمريكي واحد. قد تتقلب قيمته السوقية. ولا تضمن حيازة DigiDollar استرداده مقابل 1 دولار أمريكي أو ما قيمته 1 دولار أمريكي من DGB.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">مباشر على الشبكة الرئيسية</span></h3>
-						<p data-i18n="roadmap.digidollar.body">عملة مستقرة غير حافظة بالكامل تولّد سيولة مرتبطة بالدولار الأمريكي عبر احتياطيات DGB مقفلة زمنيًا.</p>
+						<p data-i18n="roadmap.digidollar.body">متاح على الشبكة الرئيسية لـ DigiByte: عملة مستقرة غير احتجازية بالكامل مصممة لتتبّع قيمة الدولار الأمريكي من خلال ضمان DGB مقفل زمنيًا، فُعّلت عبر إشارات المعدّنين BIP9 ويؤمّنها فريق أوراكل MuSig2 Schnorr.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">استكشف DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

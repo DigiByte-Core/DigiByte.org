@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Собственият, non-custodial stablecoin на DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar генерира ликвидност, обвързана с USD, директно в mainnet на DigiByte, като заключва DGB в on-chain резерви. Няма емитент, няма попечител и няма admin ключ — само същата proof-of-work мрежа, която защитава DGB от 2014 г.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar е проектиран да следва стойността на щатския долар чрез свръхобезпечаване с DGB. Няма емитент, няма попечител и няма admin ключ — само същата proof-of-work мрежа, която защитава DGB от 2014 г.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Изцяло non-custodial: потребителите заключват DGB, потребителите държат DigiDollar. Никоя трета страна никога не поема съхранение.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Ростер оракули MuSig2 Schnorr публикува USD ценовия feed с агрегирани, устойчиви на манипулации подписи.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT и USDC са IOU, издавани от централизирана компания, която държи резерви извън веригата. DigiDollar няма нито емитент, нито попечител. Всяка единица е обезпечена от DGB, заключен по време директно на блокчейна на DigiByte, а mint/redeem се налагат от правилата за консенсус — а не от обещанието на компания.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Какво стои зад peg-а и как USD цената достига on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Как DigiDollar се стреми към стойността на щатския долар?</summary>
 						<p data-i18n="digidollar.faq2.a">Всеки DigiDollar е обезпечен с времево заключен DGB collateral в on-chain резерви. Цената USD/DGB се доставя от ростер оракули MuSig2 Schnorr: множество независими оракули съвместно подписват всяко обновление с един агрегиран Schnorr подпис, така че мрежата валидира feed-а криптографски, без да се доверява на нито един публикуващ.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Как да mint или redeem DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mint като заключиш DGB в резервен output за DigiDollar чрез съвместим портфейл или DigiByte Core v9.26.6+. Redeem като изгориш DigiDollar, за да отключиш базовия DGB. Всички операции се разплащат в следващия 15-секунден блок — без bridge-ове, wrapper-и и off-chain посредници.</p>
+						<p data-i18n="digidollar.faq3.a">Mint като заключиш DGB в резервен output за DigiDollar чрез съвместим портфейл или DigiByte Core v9.26.6+. Отговарящите на условията собственици на трезори могат да отключат собствения си DGB collateral след падежа, като изгорят необходимото количество DigiDollar. Не се гарантира фиксирана стойност при изкупуване в USD. Всички операции се разплащат в следващия 15-секунден блок — без bridge-ове, wrapper-и и off-chain посредници.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar е проектиран да следва стойността на един щатски долар. Пазарната му стойност може да се колебае. Притежаването на DigiDollar не гарантира изкупуване за 1 щатски долар или за DGB на стойност 1 щатски долар.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">На живо в mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Изцяло не-кустодиален стейбълкойн, който генерира ликвидност, обвързана с USD, чрез заключени във времето DGB резерви.</p>
+						<p data-i18n="roadmap.digidollar.body">Работи в mainnet на DigiByte: изцяло non-custodial стейбълкойн, проектиран да следва стойността на щатския долар чрез времево заключен DGB collateral, активиран чрез BIP9 сигнализация от копачите и защитен от ростер оракули MuSig2 Schnorr.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Открийте DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>
