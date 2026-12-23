@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">DigiByten oma, ei-säilytystyyppinen stablecoin.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar tuottaa USD-sidottua likviditeettiä suoraan DigiByten mainnetissa lukitsemalla DGB:tä on-chain-reserveihin. Ei liikkeeseenlaskijaa, ei säilyttäjää eikä admin-avainta — vain sama proof-of-work-verkko, joka on suojannut DGB:tä vuodesta 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar on suunniteltu seuraamaan Yhdysvaltain dollarin arvoa DGB-ylivakuudellisuuden avulla. Ei liikkeeseenlaskijaa, ei säilyttäjää eikä admin-avainta — vain sama proof-of-work-verkko, joka on suojannut DGB:tä vuodesta 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Täysin ei-säilytystyyppinen: käyttäjät lukitsevat DGB:tä, käyttäjät pitävät DigiDollaria. Mikään kolmas osapuoli ei koskaan ota säilytystä.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">MuSig2 Schnorr -oraakkelipooli julkaisee USD-hintasyötteen aggregoiduilla, väärentämättömillä allekirjoituksilla.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT ja USDC ovat velkakirjoja, joita liikkeelle laskee keskitetty yritys, joka pitää reservit ketjun ulkopuolella. DigiDollarilla ei ole liikkeeseenlaskijaa eikä säilyttäjää. Jokainen yksikkö on katettu DGB:llä, joka on aikalukittu suoraan DigiByte-lohkoketjuun, ja mint/lunastus toteutetaan konsensussäännöillä — ei yrityksen lupauksella.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Mikä tukee peggia ja miten USD-hinta toimitetaan on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Miten DigiDollar tavoittelee Yhdysvaltain dollarin arvoa?</summary>
 						<p data-i18n="digidollar.faq2.a">Jokainen DigiDollar on katettu aikalukitulla DGB-vakuudella on-chain-reserveissä. USD/DGB-hinnan toimittaa MuSig2 Schnorr -oraakkelipooli: useat itsenäiset oraakkelit yhteisallekirjoittavat kunkin päivityksen yhdellä aggregoidulla Schnorr-allekirjoituksella, joten verkko validoi syötteen kryptografisesti luottamatta yhteen julkaisijaan.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Miten mintaan tai lunastan DigiDollaria?</summary>
-						<p data-i18n="digidollar.faq3.a">Mintaa lukitsemalla DGB DigiDollar-reservi­lähtöön DigiDollar-yhteensopivalla lompakolla tai DigiByte Core v9.26.6+:lla. Lunasta polttamalla DigiDollaria vapauttaaksesi taustalla olevan DGB:n. Kaikki toiminnot vahvistuvat seuraavassa 15 sekunnin lohkossa — ei siltoja, ei wrappereita, ei ketjun ulkopuolisia välittäjiä.</p>
+						<p data-i18n="digidollar.faq3.a">Mintaa lukitsemalla DGB DigiDollar-reservi­lähtöön DigiDollar-yhteensopivalla lompakolla tai DigiByte Core v9.26.6+:lla. Ehdot täyttävät holvin omistajat voivat erääntymisen jälkeen vapauttaa oman DGB-vakuutensa polttamalla vaaditun määrän DigiDollaria. Kiinteää USD-lunastusarvoa ei taata. Kaikki toiminnot vahvistuvat seuraavassa 15 sekunnin lohkossa — ei siltoja, ei wrappereita, ei ketjun ulkopuolisia välittäjiä.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar on suunniteltu seuraamaan yhden Yhdysvaltain dollarin arvoa. Sen markkina-arvo voi vaihdella. DigiDollarin hallussapito ei takaa lunastusta 1 USD:llä tai 1 USD:n arvosta DGB:tä.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Käynnissä mainnetissa</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Täysin ei-säilyttäjäpohjainen stablecoin, joka tuottaa USD-sidottua likviditeettiä aikalukittujen DGB-reservien kautta.</p>
+						<p data-i18n="roadmap.digidollar.body">Käytössä DigiByten mainnetissa: täysin non-custodial stablecoin, joka on suunniteltu seuraamaan Yhdysvaltain dollarin arvoa aikalukitun DGB-vakuuden avulla, aktivoitu BIP9-louhijasignaloinnilla ja MuSig2 Schnorr -oraakkelipoolin suojaama.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Tutustu DigiDollariin</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

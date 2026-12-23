@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">DigiByte 原生的非托管稳定币。</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar 通过将 DGB 锁定在链上储备中,直接在 DigiByte 主网上生成锚定美元的流动性。没有发行方、没有托管方、没有管理密钥——只有自 2014 年起就守护 DGB 的同一个工作量证明网络。</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar 旨在通过 DGB 超额抵押来跟踪美元的价值。没有发行方、没有托管方、没有管理密钥——只有自 2014 年起就守护 DGB 的同一个工作量证明网络。</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">完全非托管:用户锁定 DGB,用户持有 DigiDollar。任何第三方永远不会接管托管。</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">一组 MuSig2 Schnorr 预言机联合发布美元报价,以聚合、防篡改的签名对外提供。</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT 和 USDC 是由持有链下储备的中心化公司发行的债权凭证。DigiDollar 没有发行方,也没有托管方。每一枚都由直接锁定在 DigiByte 区块链上的 DGB 做时间锁背书,铸造/赎回由共识规则强制执行——而不是由某家公司的承诺决定。</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">什么在支撑锚定,美元价格如何上链?</summary>
+						<summary data-i18n="digidollar.faq2.q">DigiDollar 如何以美元价值为目标？</summary>
 						<p data-i18n="digidollar.faq2.a">每一枚 DigiDollar 都由链上储备中时间锁定的 DGB 抵押支撑。USD/DGB 价格由一组 MuSig2 Schnorr 预言机提供:多个独立预言机以一个聚合的 Schnorr 签名共同签署每次更新,因此网络可以在密码学上校验该数据源,无需信任任何单一发布者。</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">如何铸造或赎回 DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">通过兼容钱包或 DigiByte Core v9.26.6+,将 DGB 锁入 DigiDollar 储备输出进行铸造。销毁 DigiDollar 即可解锁底层的 DGB,完成赎回。所有操作都在下一个 15 秒的区块中结算——没有跨链桥、没有包装币,也没有任何链下中介。</p>
+						<p data-i18n="digidollar.faq3.a">通过兼容钱包或 DigiByte Core v9.26.6+,将 DGB 锁入 DigiDollar 储备输出进行铸造。符合条件的金库所有者可在到期后销毁所需数量的 DigiDollar，解锁自己的 DGB 抵押品。不保证任何固定的美元赎回价值。所有操作都在下一个 15 秒的区块中结算——没有跨链桥、没有包装币,也没有任何链下中介。</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar 旨在跟踪一美元的价值。其市场价值可能波动。持有 DigiDollar 并不保证可赎回 1 美元或价值 1 美元的 DGB。</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">已在主网上线</span></h3>
-						<p data-i18n="roadmap.digidollar.body">完全非托管的稳定币,通过时间锁定的 DGB 储备生成与美元挂钩的流动性。</p>
+						<p data-i18n="roadmap.digidollar.body">已在 DigiByte 主网上线：一种完全非托管的稳定币，旨在通过时间锁定的 DGB 抵押品跟踪美元价值，经 BIP9 矿工信号激活，并由 MuSig2 Schnorr 预言机名单保护。</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">了解 DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

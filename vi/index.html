@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Stablecoin native, non-custodial của chính DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar tạo ra thanh khoản neo theo USD trực tiếp trên mainnet DigiByte bằng cách khoá DGB trong các quỹ dự trữ on-chain. Không có nhà phát hành, không có bên giám hộ và không có admin key — chỉ có cùng mạng lưới proof-of-work đã bảo mật DGB từ năm 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar được thiết kế để bám theo giá trị của đô la Mỹ thông qua việc thế chấp vượt mức bằng DGB. Không có nhà phát hành, không có bên giám hộ và không có admin key — chỉ có cùng mạng lưới proof-of-work đã bảo mật DGB từ năm 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Hoàn toàn non-custodial: người dùng khoá DGB, người dùng nắm giữ DigiDollar. Không bên thứ ba nào từng nhận giám hộ.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Bộ oracle MuSig2 Schnorr công bố feed giá USD với chữ ký tổng hợp và chống giả mạo.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT và USDC là các IOU do một công ty tập trung phát hành và nắm giữ dự trữ ngoài chuỗi. DigiDollar không có nhà phát hành cũng không có bên giám hộ. Mỗi đơn vị được bảo chứng bằng DGB được khoá thời gian trực tiếp trên blockchain DigiByte, và mint/redeem được thực thi bởi các quy tắc đồng thuận — chứ không phải lời hứa của một công ty.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Điều gì bảo chứng cho peg và giá USD đến on-chain bằng cách nào?</summary>
+						<summary data-i18n="digidollar.faq2.q">DigiDollar hướng tới giá trị của đô la Mỹ bằng cách nào?</summary>
 						<p data-i18n="digidollar.faq2.a">Mỗi DigiDollar được bảo chứng bằng tài sản thế chấp DGB khoá thời gian trong các quỹ dự trữ on-chain. Giá USD/DGB được cung cấp bởi bộ oracle MuSig2 Schnorr: nhiều oracle độc lập cùng ký mỗi cập nhật bằng một chữ ký Schnorr tổng hợp duy nhất, để mạng lưới xác thực feed theo cách mật mã học mà không phải tin cậy bất kỳ nhà xuất bản đơn lẻ nào.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Làm thế nào để tôi mint hoặc redeem DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mint bằng cách khoá DGB vào một output dự trữ DigiDollar thông qua ví tương thích hoặc DigiByte Core v9.26.6+. Redeem bằng cách đốt DigiDollar để mở khoá DGB bên dưới. Mọi thao tác thanh toán trong khối 15 giây tiếp theo — không cầu, không wrapper, không trung gian ngoài chuỗi.</p>
+						<p data-i18n="digidollar.faq3.a">Mint bằng cách khoá DGB vào một output dự trữ DigiDollar thông qua ví tương thích hoặc DigiByte Core v9.26.6+. Chủ sở hữu vault đủ điều kiện có thể mở khoá tài sản thế chấp DGB của chính mình sau khi đáo hạn bằng cách đốt số lượng DigiDollar theo yêu cầu. Không có giá trị quy đổi USD cố định nào được bảo đảm. Mọi thao tác thanh toán trong khối 15 giây tiếp theo — không cầu, không wrapper, không trung gian ngoài chuỗi.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar được thiết kế để bám theo giá trị của một đô la Mỹ. Giá trị thị trường của nó có thể biến động. Việc nắm giữ DigiDollar không bảo đảm quy đổi được 1 USD hoặc lượng DGB trị giá 1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Trực tiếp trên mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Stablecoin hoàn toàn phi giam giữ tạo ra tính thanh khoản gắn USD thông qua dự trữ DGB khóa thời gian.</p>
+						<p data-i18n="roadmap.digidollar.body">Đang hoạt động trên mainnet DigiByte: một stablecoin hoàn toàn phi lưu ký, được thiết kế để bám theo giá trị của đô la Mỹ thông qua tài sản thế chấp DGB khoá theo thời gian, được kích hoạt bằng tín hiệu của thợ đào BIP9 và bảo vệ bởi nhóm oracle MuSig2 Schnorr.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Khám phá DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

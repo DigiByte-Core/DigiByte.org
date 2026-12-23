@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">DigiByte'ın kendi native, non-custodial stablecoin'i.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar, DGB'yi zincir üzerindeki rezervlerde kilitleyerek doğrudan DigiByte mainnet'inde USD'ye endeksli likidite üretir. İhraççı yok, saklayıcı yok ve admin anahtarı yok — sadece 2014'ten beri DGB'yi güvenceye alan aynı proof-of-work ağı.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar, DGB ile aşırı teminatlandırma yoluyla ABD dolarının değerini takip edecek şekilde tasarlanmıştır. İhraççı yok, saklayıcı yok ve admin anahtarı yok — sadece 2014'ten beri DGB'yi güvenceye alan aynı proof-of-work ağı.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Tamamen non-custodial: kullanıcılar DGB'yi kilitler, kullanıcılar DigiDollar'ı tutar. Hiçbir üçüncü taraf asla saklama üstlenmez.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">MuSig2 Schnorr oracle kadrosu, USD fiyat akışını agregat ve müdahale kanıtlı imzalarla yayınlar.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT ve USDC, zincir dışı rezervleri elinde tutan merkezi bir şirketin çıkardığı IOU'lardır. DigiDollar'ın ne ihraççısı ne de saklayıcısı vardır. Her birim, doğrudan DigiByte blockchain'inde zaman kilitli DGB ile desteklenir; mint/redeem konsensüs kuralları tarafından uygulanır — bir şirketin vaadiyle değil.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Peg'i ne destekler ve USD fiyatı zincire nasıl gelir?</summary>
+						<summary data-i18n="digidollar.faq2.q">DigiDollar ABD dolarının değerini nasıl hedefler?</summary>
 						<p data-i18n="digidollar.faq2.a">Her DigiDollar, zincir üzerindeki rezervlerde zaman kilitli DGB teminatıyla desteklenir. USD/DGB fiyatı, MuSig2 Schnorr oracle kadrosu tarafından sağlanır: birden fazla bağımsız oracle her güncellemeyi tek bir agregat Schnorr imzasıyla birlikte imzalar, böylece ağ akışı tek bir yayıncıya güvenmeden kriptografik olarak doğrular.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">DigiDollar'ı nasıl mint veya redeem ederim?</summary>
-						<p data-i18n="digidollar.faq3.a">Uyumlu bir cüzdan veya DigiByte Core v9.26.6+ ile DGB'yi bir DigiDollar rezerv çıkışına kilitleyerek mint yap. DigiDollar'ı yakarak alt katmandaki DGB'yi çözerek redeem yap. Tüm işlemler bir sonraki 15 saniyelik blokta gerçekleşir — bridge yok, wrapper yok, zincir dışı aracı yok.</p>
+						<p data-i18n="digidollar.faq3.a">Uyumlu bir cüzdan veya DigiByte Core v9.26.6+ ile DGB'yi bir DigiDollar rezerv çıkışına kilitleyerek mint yap. Uygun kasa sahipleri, vade dolduktan sonra gereken miktarda DigiDollar yakarak kendi DGB teminatlarının kilidini açabilir. Sabit bir USD itfa değeri garanti edilmez. Tüm işlemler bir sonraki 15 saniyelik blokta gerçekleşir — bridge yok, wrapper yok, zincir dışı aracı yok.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar, bir ABD dolarının değerini takip edecek şekilde tasarlanmıştır. Piyasa değeri dalgalanabilir. DigiDollar tutmak, 1 USD veya 1 USD değerinde DGB karşılığında itfayı garanti etmez.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Mainnet'te canlı</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Zaman kilitli DGB rezervleri aracılığıyla USD'ye bağlı likidite üreten tamamen saklamasız bir stablecoin.</p>
+						<p data-i18n="roadmap.digidollar.body">DigiByte mainnet’inde yayında: zaman kilitli DGB teminatı aracılığıyla ABD dolarının değerini takip edecek şekilde tasarlanmış, tamamen emanetsiz bir stablecoin; BIP9 madenci sinyalleşmesiyle etkinleştirildi ve bir MuSig2 Schnorr oracle kadrosu tarafından korunuyor.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">DigiDollar'ı keşfedin</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Stablecoin native, bukan kustodian milik DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar menjana kecairan yang berpaut pada USD terus di mainnet DigiByte dengan mengunci DGB dalam rizab on-chain. Tiada pengeluar, tiada kustodian dan tiada kunci admin — hanya rangkaian proof-of-work yang sama yang telah melindungi DGB sejak 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar direka untuk menjejaki nilai dolar AS melalui cagaran berlebihan DGB. Tiada pengeluar, tiada kustodian dan tiada kunci admin — hanya rangkaian proof-of-work yang sama yang telah melindungi DGB sejak 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Sepenuhnya bukan kustodian: pengguna kunci DGB, pengguna pegang DigiDollar. Tiada pihak ketiga yang pernah mengambil kustodi.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Kumpulan oracle MuSig2 Schnorr menerbitkan suapan harga USD dengan tandatangan agregat dan tahan gangguan.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT dan USDC ialah IOU yang dikeluarkan oleh syarikat berpusat yang menyimpan rizab di luar rantai. DigiDollar tidak mempunyai pengeluar dan tidak mempunyai kustodian. Setiap unit disokong oleh DGB yang dikunci masa terus pada blockchain DigiByte, dan mint/tebus dikuatkuasakan oleh peraturan konsensus — bukan janji syarikat.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Apa yang menyokong peg dan bagaimana harga USD sampai on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Bagaimanakah DigiDollar menyasarkan nilai dolar AS?</summary>
 						<p data-i18n="digidollar.faq2.a">Setiap DigiDollar disokong oleh cagaran DGB yang dikunci masa dalam rizab on-chain. Harga USD/DGB disampaikan oleh kumpulan oracle MuSig2 Schnorr: beberapa oracle bebas menandatangani bersama setiap kemas kini dengan satu tandatangan Schnorr agregat, supaya rangkaian mengesahkan suapan secara kriptografi tanpa mempercayai mana-mana penerbit tunggal.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Bagaimana saya mint atau tebus DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mint dengan mengunci DGB ke output rizab DigiDollar menggunakan dompet serasi atau DigiByte Core v9.26.6+. Tebus dengan membakar DigiDollar untuk membuka DGB asas. Semua operasi selesai dalam blok 15 saat berikutnya — tanpa jambatan, wrapper, atau perantara off-chain.</p>
+						<p data-i18n="digidollar.faq3.a">Mint dengan mengunci DGB ke output rizab DigiDollar menggunakan dompet serasi atau DigiByte Core v9.26.6+. Pemilik bilik kebal yang layak boleh membuka cagaran DGB milik mereka sendiri selepas tempoh matang dengan membakar jumlah DigiDollar yang diperlukan. Tiada nilai penebusan USD tetap yang dijamin. Semua operasi selesai dalam blok 15 saat berikutnya — tanpa jambatan, wrapper, atau perantara off-chain.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar direka untuk menjejaki nilai satu dolar AS. Nilai pasarannya mungkin turun naik. Memegang DigiDollar tidak menjamin penebusan sebanyak $1 USD atau DGB bernilai $1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Aktif di mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Stablecoin yang sepenuhnya bukan kustodian yang menjana kecairan terpaut USD melalui rizab DGB yang dikunci masa.</p>
+						<p data-i18n="roadmap.digidollar.body">Aktif di mainnet DigiByte: stablecoin tanpa kustodi sepenuhnya yang direka untuk menjejaki nilai dolar AS melalui cagaran DGB berkunci masa, diaktifkan melalui isyarat pelombong BIP9 dan dilindungi oleh roster oracle MuSig2 Schnorr.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Terokai DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

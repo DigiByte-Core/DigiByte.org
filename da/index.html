@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">DigiBytes egen, non-custodial stablecoin.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar genererer USD-koblet likviditet direkte på DigiByte-mainnet ved at låse DGB i on-chain-reserver. Ingen udsteder, ingen custodian og ingen adminnøgle — kun det samme proof-of-work-netværk, der har sikret DGB siden 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar er designet til at følge værdien af den amerikanske dollar gennem oversikkerhedsstillelse i DGB. Ingen udsteder, ingen custodian og ingen adminnøgle — kun det samme proof-of-work-netværk, der har sikret DGB siden 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Fuldt non-custodial: brugere låser DGB, brugere holder DigiDollar. Ingen tredjepart overtager nogensinde forvaring.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Et MuSig2 Schnorr-orakel-hold publicerer USD-prisfeedet med aggregerede, manipulationssikrede signaturer.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT og USDC er gældsbeviser udstedt af et centraliseret firma, der holder off-chain-reserver. DigiDollar har hverken udsteder eller custodian. Hver enhed er dækket af DGB, der er tids-låst direkte på DigiByte-blockchainen, og mint/indløsning håndhæves af konsensusregler — ikke af et firmas løfte.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Hvad dækker peggen, og hvordan leveres USD-prisen on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Hvordan sigter DigiDollar efter værdien af den amerikanske dollar?</summary>
 						<p data-i18n="digidollar.faq2.a">Hver DigiDollar er dækket af tids-låst DGB-collateral i on-chain-reserver. USD/DGB-prisen leveres af et MuSig2 Schnorr-orakel-hold: flere uafhængige orakler medsignerer hver opdatering med én aggregeret Schnorr-signatur, så netværket validerer feedet kryptografisk uden at stole på nogen enkelt udgiver.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Hvordan minter eller indløser jeg DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mint ved at låse DGB i en DigiDollar-reserve-output med en kompatibel wallet eller DigiByte Core v9.26.6+. Indløs ved at brænde DigiDollar for at frigive det underliggende DGB. Alle operationer afregnes i den næste 15-sekunders blok — ingen bridges, ingen wrappers, ingen off-chain-mellemled.</p>
+						<p data-i18n="digidollar.faq3.a">Mint ved at låse DGB i en DigiDollar-reserve-output med en kompatibel wallet eller DigiByte Core v9.26.6+. Berettigede vault-ejere kan frigive deres egen DGB-collateral efter udløb ved at brænde den påkrævede mængde DigiDollar. Der garanteres ingen fast indløsningsværdi i USD. Alle operationer afregnes i den næste 15-sekunders blok — ingen bridges, ingen wrappers, ingen off-chain-mellemled.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar er designet til at følge værdien af én amerikansk dollar. Markedsværdien kan svinge. At holde DigiDollar garanterer ikke indløsning til 1 USD eller DGB til en værdi af 1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Live på mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">En fuldt non-custodial stablecoin, der skaber USD-bundet likviditet via tids-låste DGB-reserver.</p>
+						<p data-i18n="roadmap.digidollar.body">Live på DigiByte-mainnet: en fuldt non-custodial stablecoin designet til at følge værdien af den amerikanske dollar gennem tids-låst DGB-collateral, aktiveret via BIP9-minersignalering og sikret af et MuSig2 Schnorr-orakel-hold.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Udforsk DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

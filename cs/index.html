@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Vlastní non-custodial stablecoin DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar generuje likviditu vázanou na USD přímo na mainnetu DigiByte tím, že uzamyká DGB v on-chain rezervách. Není zde vydavatel, custodian ani admin klíč — jen tatáž proof-of-work síť, která zabezpečuje DGB od roku 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar je navržen tak, aby sledoval hodnotu amerického dolaru prostřednictvím přezajištění pomocí DGB. Není zde vydavatel, custodian ani admin klíč — jen tatáž proof-of-work síť, která zabezpečuje DGB od roku 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Plně non-custodial: uživatelé uzamykají DGB, uživatelé drží DigiDollar. Žádná třetí strana nikdy nepřebírá úschovu.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Rošt orákul MuSig2 Schnorr publikuje USD cenový feed s agregovanými, proti manipulaci odolnými podpisy.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT a USDC jsou dluhopisy vydávané centralizovanou firmou, která drží rezervy mimo řetězec. DigiDollar nemá vydavatele ani custodianta. Každá jednotka je krytá DGB časově uzamčeným přímo na DigiByte blockchainu a mint/redeem je vynucen konsenzuálními pravidly — ne slibem firmy.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Co kryje peg a jak se cena USD dostává on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Jak DigiDollar cílí na hodnotu amerického dolaru?</summary>
 						<p data-i18n="digidollar.faq2.a">Každý DigiDollar je krytý časově uzamčeným DGB collateralem v on-chain rezervách. Cenu USD/DGB dodává rošt orákul MuSig2 Schnorr: několik nezávislých orákul spolupodepisuje každou aktualizaci jedním agregovaným Schnorrovým podpisem, takže síť feed validuje kryptograficky bez důvěry k jedinému publisheru.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Jak si mintuji nebo redempuji DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mintuj uzamčením DGB do DigiDollar rezervního výstupu pomocí kompatibilní peněženky nebo DigiByte Core v9.26.6+. Redempuj spálením DigiDollaru, čímž odemkneš bázové DGB. Všechny operace se vypořádají v následujícím 15sekundovém bloku — bez bridgů, wrapperů a off-chain prostředníků.</p>
+						<p data-i18n="digidollar.faq3.a">Mintuj uzamčením DGB do DigiDollar rezervního výstupu pomocí kompatibilní peněženky nebo DigiByte Core v9.26.6+. Způsobilí vlastníci trezorů mohou po splatnosti odemknout svůj vlastní DGB collateral spálením požadovaného množství DigiDollaru. Žádná pevná hodnota zpětné výměny v USD není zaručena. Všechny operace se vypořádají v následujícím 15sekundovém bloku — bez bridgů, wrapperů a off-chain prostředníků.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar je navržen tak, aby sledoval hodnotu jednoho amerického dolaru. Jeho tržní hodnota může kolísat. Držení DigiDollaru nezaručuje zpětnou výměnu za 1 USD ani za DGB v hodnotě 1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Živě na mainnetu</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Plně non-custodial stablecoin generující likviditu navázanou na USD prostřednictvím časově zamčených DGB rezerv.</p>
+						<p data-i18n="roadmap.digidollar.body">Běží na mainnetu DigiByte: plně non-custodial stablecoin navržený tak, aby sledoval hodnotu amerického dolaru prostřednictvím časově uzamčeného DGB collateralu, aktivovaný signalizací těžařů BIP9 a zabezpečený roštem orákul MuSig2 Schnorr.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Prozkoumat DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

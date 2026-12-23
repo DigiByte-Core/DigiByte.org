@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Ang sariling native, non-custodial stablecoin ng DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">Ang DigiDollar ay bumubuo ng USD-pegged na liquidity nang direkta sa mainnet ng DigiByte sa pamamagitan ng pag-lock ng DGB sa on-chain reserves. Walang issuer, walang custodian at walang admin key — puro ito ay yung parehong proof-of-work network na nag-iingat sa DGB mula 2014.</p>
+				<p class="lead" data-i18n="digidollar.lead">Ang DigiDollar ay idinisenyo upang sundan ang halaga ng dolyar ng US sa pamamagitan ng DGB overcollateralization. Walang issuer, walang custodian at walang admin key — puro ito ay yung parehong proof-of-work network na nag-iingat sa DGB mula 2014.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">Ganap na non-custodial: nagla-lock ng DGB ang users, humahawak ng DigiDollar ang users. Walang third party ang tumatanggap ng custody.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Ang MuSig2 Schnorr oracle roster ay naglalathala ng USD price feed gamit ang aggregated, tamper-evident na mga signature.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">Ang USDT at USDC ay mga IOU na inisyu ng isang sentralisadong kumpanya na humahawak ng off-chain reserves. Ang DigiDollar ay walang issuer at walang custodian. Ang bawat unit ay sinusuportahan ng DGB na naka-time-lock nang direkta sa DigiByte blockchain, at ang mint/redeem ay ipinatutupad ng mga consensus rule — hindi ng pangako ng isang kumpanya.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Ano ang sumusuporta sa peg at paano dumarating ang USD price on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">Paano tinatarget ng DigiDollar ang halaga ng dolyar ng US?</summary>
 						<p data-i18n="digidollar.faq2.a">Ang bawat DigiDollar ay sinusuportahan ng time-locked DGB collateral sa on-chain reserves. Ang USD/DGB price ay inihahatid ng MuSig2 Schnorr oracle roster: maraming independiyenteng oracle ang kolektibong pumipirma sa bawat update gamit ang isang aggregated Schnorr signature, kaya nave-validate ng network ang feed nang kriptograpiko nang hindi nagtitiwala sa isang publisher.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Paano ako makakapag-mint o mag-redeem ng DigiDollar?</summary>
-						<p data-i18n="digidollar.faq3.a">Mag-mint sa pamamagitan ng pag-lock ng DGB sa isang DigiDollar reserve output gamit ang isang compatible na wallet o DigiByte Core v9.26.6+. Mag-redeem sa pamamagitan ng pag-burn ng DigiDollar upang ma-unlock ang underlying DGB. Ang lahat ng operasyon ay nagsi-settle sa susunod na 15-segundong block — walang bridge, walang wrapper, walang off-chain intermediary.</p>
+						<p data-i18n="digidollar.faq3.a">Mag-mint sa pamamagitan ng pag-lock ng DGB sa isang DigiDollar reserve output gamit ang isang compatible na wallet o DigiByte Core v9.26.6+. Maaaring i-unlock ng mga kwalipikadong may-ari ng vault ang sarili nilang DGB collateral pagkatapos ng maturity sa pamamagitan ng pag-burn ng kinakailangang halaga ng DigiDollar. Walang garantisadong nakapirming halaga ng redemption sa USD. Ang lahat ng operasyon ay nagsi-settle sa susunod na 15-segundong block — walang bridge, walang wrapper, walang off-chain intermediary.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">Ang DigiDollar ay idinisenyo upang sundan ang halaga ng isang dolyar ng US. Maaaring magbago-bago ang halaga nito sa merkado. Hindi ginagarantiya ng paghawak ng DigiDollar ang redemption para sa $1 USD o DGB na nagkakahalaga ng $1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Live sa mainnet</span></h3>
-						<p data-i18n="roadmap.digidollar.body">Isang ganap na non-custodial na stablecoin na lumilikha ng USD-linked na likidong puhunan sa pamamagitan ng time-locked na DGB reserves.</p>
+						<p data-i18n="roadmap.digidollar.body">Live sa DigiByte mainnet: isang ganap na non-custodial na stablecoin na idinisenyo upang sundan ang halaga ng dolyar ng US sa pamamagitan ng time-locked na DGB collateral, in-activate sa pamamagitan ng BIP9 miner signaling at sinisigurado ng MuSig2 Schnorr oracle roster.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Tuklasin ang DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>

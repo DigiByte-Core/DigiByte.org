@@ -516,7 +516,7 @@
 			<div data-reveal data-reveal-delay="80">
 				<span class="eyebrow" data-i18n="digidollar.eyebrow">DigiDollar</span>
 				<h2 id="digidollar-title" data-i18n="digidollar.title">Własna, non-custodial stablecoin DigiByte.</h2>
-				<p class="lead" data-i18n="digidollar.lead">DigiDollar generuje płynność powiązaną z USD bezpośrednio na mainnecie DigiByte, blokując DGB w rezerwach on-chain. Nie ma emitenta, kustosza ani klucza administratora — tylko ta sama sieć proof-of-work, która zabezpiecza DGB od 2014 roku.</p>
+				<p class="lead" data-i18n="digidollar.lead">DigiDollar zaprojektowano tak, aby śledził wartość dolara amerykańskiego dzięki nadzabezpieczeniu w DGB. Nie ma emitenta, kustosza ani klucza administratora — tylko ta sama sieć proof-of-work, która zabezpiecza DGB od 2014 roku.</p>
 				<ul class="stack mt-5">
 					<li class="cluster"><i class="fas fa-lock text-cyan"></i><span data-i18n="digidollar.benefit1">W pełni non-custodial: użytkownicy blokują DGB, użytkownicy trzymają DigiDollara. Żadna strona trzecia nigdy nie przejmuje custody.</span></li>
 					<li class="cluster"><i class="fas fa-balance-scale text-cyan"></i><span data-i18n="digidollar.benefit2">Roster oracli MuSig2 Schnorr publikuje kurs USD z zagregowanymi, odpornymi na manipulacje podpisami.</span></li>
@@ -564,14 +564,15 @@
 						<p data-i18n="digidollar.faq1.a">USDT i USDC to IOU emitowane przez scentralizowaną firmę, która trzyma rezerwy poza łańcuchem. DigiDollar nie ma ani emitenta, ani kustosza. Każda jednostka jest zabezpieczona DGB zablokowanym w czasie bezpośrednio na blockchainie DigiByte, a mint/redeem jest egzekwowany przez reguły konsensusu — nie przez obietnicę firmy.</p>
 					</details>
 					<details>
-						<summary data-i18n="digidollar.faq2.q">Co stoi za peggem i jak kurs USD trafia on-chain?</summary>
+						<summary data-i18n="digidollar.faq2.q">W jaki sposób DigiDollar dąży do wartości dolara amerykańskiego?</summary>
 						<p data-i18n="digidollar.faq2.a">Każdy DigiDollar zabezpieczony jest DGB zablokowanym w czasie w rezerwach on-chain. Kurs USD/DGB dostarcza roster oracli MuSig2 Schnorr: kilka niezależnych oracli współpodpisuje każdą aktualizację jednym zagregowanym podpisem Schnorra, więc sieć waliduje feed kryptograficznie, nie ufając żadnemu pojedynczemu publikatorowi.</p>
 					</details>
 					<details>
 						<summary data-i18n="digidollar.faq3.q">Jak zmintować lub zredempować DigiDollara?</summary>
-						<p data-i18n="digidollar.faq3.a">Zmintuj, blokując DGB w wyjściu rezerwy DigiDollar za pomocą kompatybilnego portfela lub DigiByte Core v9.26.6+. Zredempuj, paląc DigiDollara, aby odblokować bazowe DGB. Wszystkie operacje rozliczają się w następnym 15-sekundowym bloku — bez bridge'y, wrapperów i pośredników off-chain.</p>
+						<p data-i18n="digidollar.faq3.a">Zmintuj, blokując DGB w wyjściu rezerwy DigiDollar za pomocą kompatybilnego portfela lub DigiByte Core v9.26.6+. Uprawnieni właściciele skarbców mogą po upływie terminu zapadalności odblokować własne zabezpieczenie DGB, spalając wymaganą ilość DigiDollara. Nie gwarantuje się żadnej stałej wartości wykupu w USD. Wszystkie operacje rozliczają się w następnym 15-sekundowym bloku — bez bridge'y, wrapperów i pośredników off-chain.</p>
 					</details>
 				</div>
+				<p class="mt-5" data-i18n="digidollar.disclaimer">DigiDollar zaprojektowano tak, aby śledził wartość jednego dolara amerykańskiego. Jego wartość rynkowa może się wahać. Posiadanie DigiDollara nie gwarantuje wykupu za 1 USD ani za DGB o wartości 1 USD.</p>
 			</div>
 		</div>
 	</div>
@@ -778,7 +779,7 @@ while True:
 					<li class="roadmap__item roadmap__item--finale">
 						<span class="roadmap__year">2026</span>
 						<h3 class="roadmap__title"><span data-i18n="roadmap.digidollar.title">DigiDollar</span> <span class="chip chip--live" data-i18n="roadmap.digidollar.live">Live na mainnecie</span></h3>
-						<p data-i18n="roadmap.digidollar.body">W pełni nie-powierniczy stablecoin generujący płynność powiązaną z USD poprzez rezerwy DGB zablokowane czasowo.</p>
+						<p data-i18n="roadmap.digidollar.body">Działa na mainnecie DigiByte: w pełni non-custodial stablecoin zaprojektowany tak, aby śledził wartość dolara amerykańskiego dzięki zablokowanemu czasowo zabezpieczeniu DGB, aktywowany sygnalizacją górników BIP9 i zabezpieczony zespołem wyroczni MuSig2 Schnorr.</p>
 						<a class="btn btn--primary btn--sm mt-3" href="#digidollar"><span data-i18n="roadmap.digidollar.cta">Poznaj DigiDollar</span> <i class="fas fa-arrow-down"></i></a>
 					</li>
 				</ol>
